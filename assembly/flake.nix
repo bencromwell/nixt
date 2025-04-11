@@ -19,6 +19,12 @@
           gcc
           gdb
         ];
+
+        shellHook = ''
+          nasm --version
+          gcc --version | head -n 1
+          gdb --version | head -n 1
+        '';
       };
     });
 }
